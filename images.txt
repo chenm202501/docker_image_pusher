@@ -1,1 +1,1 @@
-redis:7.2.0
+mcr.microsoft.com/dotnet/sdk:10.0
